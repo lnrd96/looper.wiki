@@ -1,3 +1,6 @@
+This class diagram omits the audio processing methods and attributes in order to focus on the relationship of the components regarding responsibilities and thread defering.
+
+
 ```mermaid
 classDiagram
     class AudioMemory{
