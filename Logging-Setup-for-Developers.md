@@ -16,9 +16,7 @@ Or you may change the standard setting in the root `CMakeLists.txt`.
 Our logging setup allows to specify a custom directory for the log files. This can be handy if you want to direct logs to a specific location for analysis.
 
 To specify a log directory, use the LOG_DIRECTORY variable:
-```
-bash
-
+```bash
 cmake .. -DLOG_DIRECTORY="/path/to/your/log/directory"
 ```
 If not specified, logs will be placed in the default directory `Plugin/Logfiles`. 
