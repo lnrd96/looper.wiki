@@ -1,4 +1,4 @@
-This class diagram omits the audio processing methods and attributes in order to focus on the relationship of the components regarding responsibilities and thread defering.
+This class diagram is supposed to give a high level overview of the project architecture.
 
 
 ```mermaid
