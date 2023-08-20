@@ -1,5 +1,3 @@
-# Logging Setup for Developers
-
 Welcome, contributors! Our plugin utilizes a JUCE's logging mechanism to help debug and trace any issues. This guide will walk you through the process of setting up logging for development purposes.
 ## Enabling Logging
 
@@ -15,7 +13,7 @@ bash
 
 cmake .. -DENABLE_LOGGING=OFF
 ```
-Specifying the Log Directory
+## Specifying the Log Directory
 
 Our logging setup allows to specify a custom directory for the log files. This can be handy if you want to direct logs to a specific location for analysis.
 
