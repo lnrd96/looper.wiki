@@ -1,13 +1,13 @@
 Welcome to the Looper Plugin Contributor's Wiki
 
-Thank you for considering contributing to the project. I did my best to designed a space that promotes collaboration, creativity, and learning. Below you'll find my thoughts on how to bring this projec to the next level.
+Thank you for considering contributing to the project. I did my best to design a space that promotes collaboration, creativity, and learning. Below you'll find my thoughts on how to bring this projec to the next level.
 
 ## Regular Contributor Meetings
 I would like to host regular contributor meetings to ensure seamless collaboration - whether it is monthly or weekly, let's see.
 I suggest a workflow inspired by the SCRUM methodology. We incorporate practices such as Review, Release, Retrospective, and Sprint Planning.
 
 During these meetings, we'll discuss and distribute future tasks. These tasks will be listed as tickets on our feature board. (A link and screenshot of the feature board will be added soon.)
-As host I would like to loosely act as product owner (the SCRUM role), so my role is merely to guide the meeting. I hope the experiences I've had from successful university projects in this role will boost our collaboration.
+Next to developing I can loosely act as product owner (the SCRUM role), so my role is merely to guide the meeting and plan and track the development over the sprints. I have experience in doing so in [this project](https://github.com/amosproj/amos2022ws04-specitem-database).
 
 Note: Our goal is to distribute tasks in a manner that lets us maintain a consistent pace. We want to ensure that this remains an enjoyable side project for all contributors.
 
