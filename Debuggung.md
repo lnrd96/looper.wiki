@@ -3,12 +3,14 @@
 1. Configure `settings.json` with `CMAKE_BUILD_TYPE=Debug`
 2. Symlink the built `.vst3` into `/Library/Audio/Plug-Ins/VST3` so Studio One loads the latest debug build.  
 `sudo ln -sfn /path/to/your/build/Looper.vst3 /Library/Audio/Plug-Ins/VST3/Looper.vst3`
-3. Create a VSCode launch configuration that starts Studio One and attach the LLDB debugger so breakpoints hit when the plugin is loaded.  
+3. Create a VSCode launch configuration that starts Studio One and attach the LLDB debugger so breakpoints hit when the plugin is loaded.
+settings.json:  
 ```
     "cmake.configureArgs": [
         "-DCMAKE_BUILD_TYPE=Debug"
     ],
 ```
+launch.json
 ```
 {
   "version": "0.2.0",
