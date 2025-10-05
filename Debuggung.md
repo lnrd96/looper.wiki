@@ -1,41 +1,32 @@
-# 🔍 Quick Guide: Debugging with `lldb`
-
-## Launch DAW
-e.g. Studio One 7 on Mac
-```bash
-lldb lldb /Applications/Studio\ One\ 7.app/Contents/MacOS/Studio\ One
-run
+# Debugging from within VSCode with lldb debugger
+0. VSCode Extension *CodeLLDB* by Vadim Chugunov
+1. Configure `settings.json` with `CMAKE_BUILD_TYPE=Debug`
+2. Symlink the built `.vst3` into `/Library/Audio/Plug-Ins/VST3` so Studio One loads the latest debug build.  
+`sudo ln -sfn /path/to/your/build/Looper.vst3 /Library/Audio/Plug-Ins/VST3/Looper.vst3`
+3. Create a VSCode launch configuration that starts Studio One and attach the LLDB debugger so breakpoints hit when the plugin is loaded.  
+```
+    "cmake.configureArgs": [
+        "-DCMAKE_BUILD_TYPE=Debug"
+    ],
+```
+```
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Studio One Debug",
+      "type": "lldb",
+      "request": "launch",
+      "program": "/Applications/Studio One 7.app/Contents/MacOS/Studio One",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "stopOnEntry": false,
+      "sourceLanguages": ["cpp"],
+      "env": {
+        "JUCE_ENABLE_PLUGIN_DEBUGGING": "1"
+      }
+    }
+  ]
+}
 ```
 
-## Set a Breakpoint
-```bash
-breakpoint set --name functionName
-# or
-breakpoint set --file LooperProcessor.cpp --line 42
-```
-
-## Run or Continue Execution
-```bash
-run          # Start the app
-continue     # Resume after breakpoint
-```
-
-## Inspect Values
-```bash
-frame variable             # Show local variables
-print myVar                # Print value of variable
-expression myVar = 42      # Modify value
-```
-
-## Backtrace and Step
-```bash
-bt              # Backtrace (stack)
-step            # Step into
-next            # Step over
-finish          # Step out
-```
-
-## Quit
-```bash
-quit
-```
