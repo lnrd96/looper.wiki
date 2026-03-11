@@ -7,11 +7,18 @@ cmake ..
 cmake --build .
 ```
 ### Dependencies
-#### Linux
-Needed for dynamically updating the JUCE 
-`sudo apt install pkg-config`
-Executables will be at `build/Plugin/Looper/Looper_artefacts/`.
 
+#### Linux dependencies for building JUCE project (Ubuntu/Debian)
+```bash
+sudo add-apt-repository universe
+sudo apt update
+sudo apt install \
+  build-essential cmake pkg-config \
+  libx11-dev libxext-dev libxinerama-dev libxcursor-dev libxrandr-dev \
+  libfreetype6-dev libasound2-dev libjack-jackd2-dev \
+  libcurl4-openssl-dev mesa-common-dev freeglut3-dev \
+  libgtk-3-dev libwebkit2gtk-4.1-dev
+```
 ## Debugging
 To use debugging the following command needs to be used instead.
 ```bash
