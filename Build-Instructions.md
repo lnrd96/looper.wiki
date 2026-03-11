@@ -6,6 +6,10 @@ cd build
 cmake .. 
 cmake --build .
 ```
+### Dependencies
+#### Linux
+Needed for dynamically updating the JUCE 
+`sudo apt install pkg-config`
 Executables will be at `build/Plugin/Looper/Looper_artefacts/`.
 
 ## Debugging
